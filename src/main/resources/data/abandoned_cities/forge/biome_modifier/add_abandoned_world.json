@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "abandoned_cities:abandoned_world",
+  "step": "top_layer_modification"
+}

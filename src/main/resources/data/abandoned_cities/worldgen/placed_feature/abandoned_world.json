@@ -1,0 +1,6 @@
+{
+  "feature": "abandoned_cities:abandoned_world",
+  "placement": [
+    { "type": "minecraft:biome" }
+  ]
+}
